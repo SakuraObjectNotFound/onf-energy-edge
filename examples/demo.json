@@ -1,0 +1,23 @@
+{
+  "mode": "demo",
+  "server_url": "http://127.0.0.1:8710",
+  "station_id": 1,
+  "device_code": "ESS-01",
+  "queue": "../state/demo.sqlite3",
+  "interval_seconds": 10,
+  "max_pending": 100000,
+  "modbus": {
+    "host": "127.0.0.1",
+    "port": 15020,
+    "unit": 1,
+    "function": 4,
+    "fields": {
+      "powerKw":      {"address": 0, "type": "i16", "scale": 0.1},
+      "soc":          {"address": 1, "type": "u16", "scale": 0.1},
+      "temperatureC": {"address": 2, "type": "i16", "scale": 0.1},
+      "loadKw":       {"address": 3, "type": "u16", "scale": 0.1},
+      "pvKw":         {"address": 4, "type": "u16", "scale": 0.1},
+      "gridKw":       {"address": 5, "type": "i16", "scale": 0.1}
+    }
+  }
+}

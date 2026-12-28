@@ -1,0 +1,28 @@
+# SPDX-FileCopyrightText: 2026 object not found
+# SPDX-License-Identifier: MIT
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.env.*
+!.env.example
+*.local.json
+*.local.toml
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+state/
+output/
+dist/
+build/
+.idea/
+.vscode/
+.DS_Store
